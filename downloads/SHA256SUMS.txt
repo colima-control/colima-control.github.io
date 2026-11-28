@@ -1,0 +1,2 @@
+77d9499d6297246c712e8c0a3a89b44a2439217b828bf4caaced21b3027eace9  Colima-Control-macOS.dmg
+13d983b8cf383e34c3da1ce3b5b4e17205e3cbb3660f0bda7aae4447c17b7400  colima-control-linux.tar.gz
